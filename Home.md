@@ -1,11 +1,11 @@
 # Welcome to the TaskIt wiki!
 
 ## Team
-Colin D'Amore
-Kevin Gordon
-Sharon Hains
-Julian Isla
-Brady Pomerleau 
+Colin D'Amore<br>
+Kevin Gordon<br>
+Sharon Hains<br>
+Julian Isla<br>
+Brady Pomerleau<br> 
 Haozheng Qin
 
 ## Project Part 2
