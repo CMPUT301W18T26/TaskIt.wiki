@@ -12,53 +12,84 @@ Here is a docs version of the project specs: [Google Docs Milestones](https://dr
 ## Timetable
 |                |    Feb. 12     |     Feb. 19    |     Feb. 26    |      Mar. 5    |     Mar. 12    |      Mar. 19   |     Mar. 26    |      Apr. 2    |     Apr. 9     |
 | -------------- | -------------  | -------------  | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- |
-|   **Milestones**   | [Pt.2 Feb. 16](https://docs.google.com/document/d/1ZohKPeuXttiy5rMsMVWiX4aQy3ldk0BHOt4SWmqoOFk/edit?usp=sharing) |          | [Pt.3 Feb. 26](https://docs.google.com/document/d/1jKcHuWA9c4idvz0kUKmCACMEDdvLkfJCGPc_SWYsvk8/edit?usp=sharing) | | | [Pt.4 Mar. 19 ](https://docs.google.com/document/d/1EE3DW04-iF1pVxHtddB0nsmFXHjmsIjxI6J1UrI4z48/edit?usp=sharing) | | | | [Pt.5 Apr. 9](https://docs.google.com/document/d/1QvfEenIxtVS3sdO_sKwUB9tuDL1Lini5WqaoeedmKXk/edit?usp=sharing) | |
-| **Project Pt. 2** | | | | | | | | | | |
-| Requirements Specification | X | | | | | | | | | |
-| UI Mockup and Storyboard | X | | | | | | | | | |
-| Release Planning | X | | | | | | | | | |
-| Glossary and Information Sources | X | | | | | | | | | |
-| **Project Pt. 3** | | | | | | | | | | |
-| Addressing Feedback | | | | | | | | | | |
-| Object-Oriented Analysis and Design | | | | | | | | | | |
-| Unit Testing | | | | | | | | | | |
-| **Project Pt. 4** | | | | | | | | | | |
-| Addressing Feedback | | | | | | | | | | |
-| Code Base of Prototype | | | | | | | | | | |
-| Code Documentation | | | | | | | | | | |
-| Test Cases | | | | | | | | | | |
-| Object-Oriented Design | | | | | | | | | | |
-| Release Planning | | | | | | | | | | |
-| Reuse Statement | | | | | | | | | | |
-| **Project Pt. 5** | | | | | | | | | | |
-| Addressing feedback | | | | | | | | | | |
-| Code Base of Prototype | | | | | | | | | | |
-| Code Documentation | | | | | | | | | | |
-| Test Cases | | | | | | | | | | |
-| Requirements Specification | | | | | | | | | | |
-| Object-Oriented Design | | | | | | | | | | |
-| Release Planning | | | | | | | | | | |
-| Reuse Statement | | | | | | | | | | |
-| Demo Presentation | | | | | | | | | | |
-| Promotional Video | | | | | | | | | | |
+|   **Milestones**   | [Pt.2 Feb. 16](https://docs.google.com/document/d/1ZohKPeuXttiy5rMsMVWiX4aQy3ldk0BHOt4SWmqoOFk/edit?usp=sharing) | | [Pt.3 Feb. 26](https://docs.google.com/document/d/1jKcHuWA9c4idvz0kUKmCACMEDdvLkfJCGPc_SWYsvk8/edit?usp=sharing) | | | [Pt.4 Mar. 19 ](https://docs.google.com/document/d/1EE3DW04-iF1pVxHtddB0nsmFXHjmsIjxI6J1UrI4z48/edit?usp=sharing)  | | | [Pt.5 Apr. 9](https://docs.google.com/document/d/1QvfEenIxtVS3sdO_sKwUB9tuDL1Lini5WqaoeedmKXk/edit?usp=sharing) |
+| **Project Pt. 2**                   |   |   |   |   |   |   |   |   |   |
+| Requirements Specification          | X |   |   |   |   |   |   |   |   |
+| UI Mockup and Storyboard            | X |   |   |   |   |   |   |   |   |
+| Release Planning                    | X |   |   |   |   |   |   |   |   |
+| Glossary and Information Sources    | X |   |   |   |   |   |   |   |   |
+| **Project Pt. 3**                   |   |   |   |   |   |   |   |   |   |
+| Addressing Feedback                 |   | O |   |   |   |   |   |   |   |
+| Object-Oriented Analysis and Design |   | O | O |   |   |   |   |   |   |
+| Unit Testing 						  |   |   | O |   |   |   |   |   |   |
+| **Project Pt. 4**					  |   |   |   |   |   |   |   |   |   |
+| Addressing feedback 				  |   |   |   | O |   |   |   |   |   |
+| Code Base of Prototype              |   |   |   | O | O | O |   |   |   |
+| Code Documentation                  |   |   |   |   | O |   |   |   |   |
+| Test Cases                          |   |   |   | O | O | O |   |   |   |
+| Object-Oriented Design              |   |   |   |   | O |   |   |   |   |
+| Release Planning                    |   |   |   |   | O |   |   |   |   |
+| Reuse Statement                     |   |   |   |   | O |   |   |   |   |
+| **Project Pt. 5**                   |   |   |   |   |   |   |   |   |   |
+| Addressing feedback                 |   |   |   |   |   |   | O |   |   |
+| Code Base of Prototype              |   |   |   |   |   |   | O | O | O |
+| Code Documentation                  |   |   |   |   |   |   | O |   |   |
+| Test Cases                          |   |   |   |   |   |   | O | O |   |
+| Requirements Specification          |   |   |   |   |   |   |   | O |   |
+| Object-Oriented Design              |   |   |   |   |   |   | O | O |   |
+| Release Planning                    |   |   |   |   |   |   | O |   |   |
+| Reuse Statement                     |   |   |   |   |   |   |   |   | O |
+| Demo Presentation                   |   |   |   |   |   |   |   |   | O |
+| Promotional Video                   |   |   |   |   |   |   | O |   | O |
 |    smSpace     |    smSpace     |    smSpace     |    smSpace     |    smSpace     |    smSpace     |    smSpace     |    smSpace     |    smSpace     |    smSpace     |
 | Blank Row | | | | | | | | | | |
 
+## Project Part 4 Release Plan
+|                          | Use Case |
+| ------------------------ | -------- |
+| **Task Basics**          |
+|                          | 01.01.01: Add Task to Task List
+|                          | 01.02.01: View List Task Status
+|                          | 01.03.01: Edit Task Details
+|                          | 01.04.01: Delete Task
+| **Task Details**         |
+|                          | 02.01.01: View Selected Task Details
+|                          | 02.02.01: View Task Status
+| **User Profile**         | 
+|                          | 03.01.01: Create Account
+|                          | 03.02.01: Edit Contact Information
+|                          | 03.03.01: Show User Name
+| **Searching**            |
+|                          | 04.01.01: Search By Keyword 
+|                          | 04.02.01: Display Search Results
+| **Task Bidding**         |
+|                          | 05.01.01: Make a Bid
+|                          | 05.02.01: View Task User Bidded On
+|                          | 05.03.01: Notify of bid
+|                          | 05.04.01: View bidded tasks
+|                          | 05.05.01: View Task Bids
+|                          | 05.06.01: Accept Bid
+|                          | 05.07.01: Decline Bid
+| **Task Assigned**        |
+|                          | 06.01.01: View List of Tasks
+|                          | 06.02.01: View Tasks Assigned
+| **Task Done**            |
+|                          | 07.01.01: Task done status
+|                          | 07.02.01: Set Task Status Requested
 
-|                |    Feb. 12     |     Feb. 19    |     Feb. 26    |      Mar. 5    |     Mar. 12    |      Mar. 19   |     Mar. 26    |      Apr. 2    |     Apr. 9     |
-| -------------- | -------------  | -------------  | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- |
-|   **Milestones**   | [Pt.2 Feb. 16](https://docs.google.com/document/d/1ZohKPeuXttiy5rMsMVWiX4aQy3ldk0BHOt4SWmqoOFk/edit?usp=sharing) |          | [Pt.3 Feb. 26](https://docs.google.com/document/d/1jKcHuWA9c4idvz0kUKmCACMEDdvLkfJCGPc_SWYsvk8/edit?usp=sharing) | | | [Pt.4 Mar. 19 ](https://docs.google.com/document/d/1EE3DW04-iF1pVxHtddB0nsmFXHjmsIjxI6J1UrI4z48/edit?usp=sharing) | | | | [Pt.5 Apr. 9](https://docs.google.com/document/d/1QvfEenIxtVS3sdO_sKwUB9tuDL1Lini5WqaoeedmKXk/edit?usp=sharing) | |
-| **Task Basics** | | | | | | | | | | |
-| **Task Details** | | | | | | | | | | |
-| **Searching** | | | | | | | | | | |
-| **Task Bidding** | | | | | | | | | | |
-| **Task Assigned** | | | | | | | | | | |
-| **Task Done** | | | | | | | | | | |
-| **Offline behavior** | | | | | | | | | | |
-| **Photographs** | | | | | | | | | | |
-| **Geolocation and Maps** | | | | | | | | | | |
-| **"Wow" Factor** | | | | | | | | | | |
-| **Server Backend** | | | | | | | | | | |
-|    smSpace     |    smSpace     |    smSpace     |    smSpace     |    smSpace     |    smSpace     |    smSpace     |    smSpace     |    smSpace     |    smSpace     |
-| Blank Row | | | | | | | | | | |
+## Project Part 5 Release Plan
+|                          | Use Case |
+| ------------------------ | -------- |
+| **Offline behavior**     | 
+| **Photographs**          | 
+|                          | 09.01.01: Add Photo to Task
+|                          | 09.02.01: View Task Images
+| **Geolocation and Maps** |
+|                          | 10.01.01: Add Location
+|                          | 10.02.01: View Location
+|                          | 10.03.01: Map Of All Tasks
+| **"Wow" Factor**         |
+|                          | 11.01.01: View Rating
+|                          | 11.02.01: Give Rating
+
 

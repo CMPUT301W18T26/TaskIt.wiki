@@ -125,7 +125,7 @@
  
 
 #### US 03.02.01<br />As a user, I want to edit the contact information in my profile
-##### Use case Edit Contact Information: 03.02.01
+##### Use case 03.02.01: Edit Contact Information
 | Category | Description| 
 | ---- | ---- | 
 | **Participating Actors** | User | 
@@ -197,7 +197,7 @@
  
 
 #### US 05.01.01<br />As a task provider, I want to make a bid on a given task with status: requested or bidded, using a monetary amount.
-##### Use case Make a Bid: 05.01.01
+##### Use case 05.01.01: Make a Bid
 | Category | Description| 
 | ---- | ---- | 
 | **Participating Actors** | User (provider) | 
@@ -233,7 +233,7 @@
  
 
 #### US 05.03.01<br />As a task requester, I want to be notified of a bid on my tasks.
-##### Use case Notify of bid: 05.03.01
+##### Use case 05.03.01: Notify of bid
 | Category | Description| 
 | ---- | ---- | 
 | **Participating Actors** | System | 
@@ -251,7 +251,7 @@
  
 
 #### US 05.04.01<br />As a task requester, I want to view a list of my tasks with status bidded, each having one or more bids.
-##### Use case View bidded tasks: 05.01.01
+##### Use case 05.04.01: View bidded tasks
 | Category | Description| 
 | ---- | ---- | 
 | **Participating Actors** | User (requester) | 
@@ -268,6 +268,7 @@
 ##### Test Cases 
  
 
+#### US 05.05.01<br />As a task requester, I want to view the bids on one of my tasks.
 ##### Use case 05.05.01: View Task Bids
 | Category | Description| 
 | ---- | ---- | 
@@ -286,7 +287,7 @@
  
 
 #### US 05.06.01<br />As a task requester, I want to accept a bid on one of my tasks, setting its status to assigned, and clearing any other bids on that task.
-##### Use case Accept Bid: 05.06.01
+##### Use case 05.06.01: Accept Bid
 | Category | Description| 
 | ---- | ---- | 
 | **Participating Actors** | User (requester) | 
@@ -303,6 +304,7 @@
 ##### Test Cases 
  
 
+#### US 05.07.01<br />As a task requester, I want to decline a bid on one of my tasks.
 ##### Use case 05.07.01: Decline Bid
 | Category | Description| 
 | ---- | ---- | 
@@ -321,7 +323,7 @@
  
 
 #### US 06.01.01<br />As a task provider, I want to view a list of tasks I am assigned, each task with its task requester username, title, status, and my accepted bid.
-##### Use case View List of Tasks: 06.01.01
+##### Use case 06.01.01: View List of Tasks
 | Category | Description| 
 | ---- | ---- | 
 | **Participating Actors** | User (provider) | 
@@ -339,7 +341,7 @@
  
 
 #### US 06.02.01<br />As a task requester, I want to view a list of my tasks with status: assigned, each task with its task provider username, title, status, and accepted bid
-##### Use case View Tasks Assigned: 06.02.01
+##### Use case 06.02.01: View Tasks Assigned
 | Category | Description| 
 | ---- | ---- | 
 | **Participating Actors** | User (requester) | 
@@ -357,7 +359,7 @@
  
 
 #### US 07.01.01<br />As a task requester, I want to set a task with status: assigned to have status: done, when it is completed.
-##### Use case Task done status: 07.01.01
+##### Use case 07.01.01: Task done status
 | Category | Description| 
 | ---- | ---- | 
 | **Participating Actors** | User (requester) | 
@@ -393,7 +395,7 @@
  
 
 #### US 09.01.01<br />As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.
-##### Use case Add Photo to Task: 09.01.01
+##### Use case 09.01.01: Add Photo to Task
 | Category | Description| 
 | ---- | ---- | 
 | **Participating Actors** | User (requester) | 
@@ -411,7 +413,7 @@
  
 
 #### US 09.02.01<br />As a task requester or provider, I want to view any attached photograph for a task
-##### Use case View Task Images: 09.02.01
+##### Use case 09.02.01: View Task Images
 | Category | Description| 
 | ---- | ---- | 
 | **Participating Actors** | User | 
@@ -465,7 +467,7 @@
  
 
 #### US 10.03.01<br />As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bidded, that are within 5 km of my current location.
-##### Use case Map Of All Tasks: 10.03.01
+##### Use case 10.03.01: Map Of All Tasks
 | Category | Description| 
 | ---- | ---- | 
 | **Participating Actors** | User (provider) | 
@@ -483,7 +485,7 @@
  
 
 #### US 11.01.01<br />As a requestor or provider, I would like to see a rating of the user I will accept work from or provide work for respectively.
-##### Use case View Rating: 11.01.01
+##### Use case 11.01.01: View Rating
 | Category | Description| 
 | ---- | ---- | 
 | **Participating Actors** | User | 
@@ -501,7 +503,7 @@
  
 
 #### US 11.02.01 As a requestor or provider, I would like to give a rating to the user who completed my task or to the user whose task I completed respectively
-##### Use case Give Rating: 11.02.01
+##### Use case 11.02.01: Give Rating
 | Category | Description| 
 | ---- | ---- | 
 | **Participating Actors** | User sees requested/bidded tasks within 5km of their location | 
