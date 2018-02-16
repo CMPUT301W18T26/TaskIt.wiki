@@ -6,9 +6,12 @@ The individual who is currently using or operating the application.
 The piece of work set by the task requester, which is taken on by the task provider of the task requesters choice.
 ### Bid 
 A price offer set by the task provider to complete the chosen task in which the task requester will be able to accept as a price to pay for the task to be completed.
+### Contact Information
+The username, email, and phone number of the selected user.
 
 ## Informational References
 ### Similar Apps
 https://www.taskrabbit.com/
 http://labormeapp.com/
 https://www.airtasker.com/
+https://github.com/CMPUT301F15T05/cuddly-quack
