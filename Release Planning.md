@@ -45,8 +45,9 @@ Here is a docs version of the project specs: [Google Docs Milestones](https://dr
 | Blank Row | | | | | | | | | | |
 
 
-| |    Feb. 12     |     Feb. 19    |     Feb. 26    |      Mar. 5    |     Mar. 12    |      Mar. 19   |     Mar. 26    |      Apr. 2    |     Apr. 9     |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|                |    Feb. 12     |     Feb. 19    |     Feb. 26    |      Mar. 5    |     Mar. 12    |      Mar. 19   |     Mar. 26    |      Apr. 2    |     Apr. 9     |
+| -------------- | -------------  | -------------  | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- |
+|   **Milestones**   | [Pt.2 Feb. 16](https://docs.google.com/document/d/1ZohKPeuXttiy5rMsMVWiX4aQy3ldk0BHOt4SWmqoOFk/edit?usp=sharing) |          | [Pt.3 Feb. 26](https://docs.google.com/document/d/1jKcHuWA9c4idvz0kUKmCACMEDdvLkfJCGPc_SWYsvk8/edit?usp=sharing) | | | [Pt.4 Mar. 19 ](https://docs.google.com/document/d/1EE3DW04-iF1pVxHtddB0nsmFXHjmsIjxI6J1UrI4z48/edit?usp=sharing) | | | | [Pt.5 Apr. 9](https://docs.google.com/document/d/1QvfEenIxtVS3sdO_sKwUB9tuDL1Lini5WqaoeedmKXk/edit?usp=sharing) | |
 | **Task Basics** | | | | | | | | | | |
 | **Task Details** | | | | | | | | | | |
 | **Searching** | | | | | | | | | | |
