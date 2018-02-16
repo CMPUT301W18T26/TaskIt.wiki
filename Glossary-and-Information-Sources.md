@@ -8,3 +8,7 @@ The piece of work set by the task requester, which is taken on by the task provi
 A price offer set by the task provider to complete the chosen task in which the task requester will be able to accept as a price to pay for the task to be completed.
 
 ## Informational References
+### Similar Apps
+https://www.taskrabbit.com/
+http://labormeapp.com/
+https://www.airtasker.com/
