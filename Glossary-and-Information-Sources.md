@@ -13,7 +13,7 @@ Part of a tasks details. Can be requested, bidded, assigned, or done. Changes ba
 
 ## Informational References
 ### Similar Apps
-https://www.taskrabbit.com/
-http://labormeapp.com/
-https://www.airtasker.com/
-https://github.com/CMPUT301F15T05/cuddly-quack
+https://www.taskrabbit.com/<br/>
+http://labormeapp.com/<br/>
+https://www.airtasker.com/<br/>
+https://github.com/CMPUT301F15T05/cuddly-quack<br/>
