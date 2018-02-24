@@ -13,5 +13,5 @@ Haozheng Qin
 2. [User Interface Mockup and Storyboard](https://github.com/CMPUT301W18T26/TaskIt/wiki/User-Interface-Mockup-and-Storyboard)
 3. [Release Planning](https://github.com/CMPUT301W18T26/TaskIt/wiki/Release-Planning)
 4. [Glossary and Information Sources](https://github.com/CMPUT301W18T26/TaskIt/wiki/Glossary-and-Information-Sources)
-5. [License](https://github.com/CMPUT301W19T26/TaskIt/wiki/License)
+5. [License](https://github.com/CMPUT301W18T26/TaskIt/wiki/License)
 
