@@ -7,7 +7,7 @@
 | **Trigger** | User chooses add task option | 
 | **PreCondition** | User has task to add | 
 | **PostCondition** | Task successfully added | 
-| **Flow** | 1. System diplays title, description, location, and photos fields for editing<br />2. User selects field to edit<br />3. System supplies input method<br />4. User inputs information<br />5. When fields filled out user chooses add | 
+| **Flow** | 1. User is on List of Tasks screen<br />2. User selects button to add new task<br />3. System diplays title, description, location, and photos fields for editing<br />4. User selects field to edit<br />5. System supplies input method<br />6. User inputs information<br />7. When fields filled out user chooses add<br />8. System updates database with new task entry for User | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -25,7 +25,7 @@
 | **Trigger** | User chooses the add task option | 
 | **PreCondition** | User has tasks | 
 | **PostCondition** | User is able to view list of tasks and status | 
-| **Flow** | 1. User chooses view my tasks option<br />2. System displays list of requested tasks<br /> | 
+| **Flow** | 1. User is on Main/Home screen<br />2. User chooses view my tasks option<br />3. System displays list of users tasks with titles and status on List of Tasks Screen<br /> | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -43,7 +43,7 @@
 | **Trigger** | User selects "edit" option | 
 | **PreCondition** | User has task(s) added under their account | 
 | **PostCondition** | Task is edited | 
-| **Flow** | 1. System displays task's current properties in editable fields<br />2. User chooses fields to edit<br />3. When desired information is entered user selects 'save' option<br />4. System stores new information | 
+| **Flow** | 1. User is viewing a task on View Task screen<br />2. User selects Edit Task option<br />3. System displays task's current properties in editable fields on Modify Task Screen<br />4. User chooses fields to edit<br />5. When desired information is entered user selects 'save' option<br />6. System updates task information in database | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -61,7 +61,7 @@
 | **Trigger** | User selects "delete" option | 
 | **PreCondition** | User has task(s) added under their account | 
 | **PostCondition** | Task is deleted | 
-| **Flow** | 1. User chooses delete task option<br />2. System prompts for confirmation of deletion<br />3. User selects confirmation option<br />4. System deletes task | 
+| **Flow** | 1. User is viewing a task on View Task screen<br />2. User chooses delete task option<br />3. System prompts for confirmation of deletion<br />4. User selects confirmation option<br />5. System deletes task from database | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -79,7 +79,7 @@
 | **Trigger** | User selects the task | 
 | **PreCondition** | List of tasks is displayed | 
 | **PostCondition** | Task details displayed | 
-| **Flow** | 1. User clicks a task<br />2. Task details are displayed to user | 
+| **Flow** | 1. User is on List of Tasks screen<br />2. User clicks a task<br />3. System retrieves task information from database<br />4. Task details are displayed to user | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -97,7 +97,7 @@
 | **Trigger** | User selects task | 
 | **PreCondition** | List of tasks displayed | 
 | **PostCondition** | Task status is displayed | 
-| **Flow** | 1. User selects task<br />2. The status of the task is shown to the user | 
+| **Flow** | 1. User is on List of Tasks screen<br />2. User selects task<br />3. System retrieves task status from database<br />4. The status of the task is shown to the user | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -115,7 +115,7 @@
 | **Trigger** | User selects "create account" option | 
 | **PreCondition** | User must be in at login screen | 
 | **PostCondition** | User has a newly created account | 
-| **Flow** | 1. User selects "create account" option<br />2. User enters a unique username<br />3. User enters an email address<br />4. User enters valid phone number<br />5. User selects "create account" option<br />6. User is taken to main screen | 
+| **Flow** | 1. User is on initial Log in screen <br />2. User selects "create account" option<br />3. User enters a unique username<br />4. User enters an email address<br />5. User enters valid phone number<br />6. User selects "create account" option<br />7. System validates account information (checks for username/email address already in use in database)<br />8a. If create account is successful, System updates database with new user and User is taken back to Log in screen<br />8b. If create account is unsuccessful, User is given error message indicating field to change | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -133,7 +133,7 @@
 | **Trigger** | User presses "edit profile" button | 
 | **PreCondition** | Edit profile button is shown | 
 | **PostCondition** | User edits contact information | 
-| **Flow** | 1. User selects the "edit profile" option<br />2. User is taken to screen where they can edit contact information<br />3. User selects "done" option <br />4. User is taken back to main screen | 
+| **Flow** | 1. User is on User Profile screen<br />2. User selects the "edit profile" option<br />3. User is taken to screen where they can edit contact information<br />4. User edits fields<br />5. User selects "Update Info" option<br />6. System updates user information in database <br />7. User is taken back to User Profile screen with updated information | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -151,7 +151,7 @@
 | **Trigger** | select username | 
 | **PreCondition** | a username is shown | 
 | **PostCondition** | (other) user information is displayed to user | 
-| **Flow** | 1. User selects username<br />2. User is taken to user profile screen<br />3. User is able to view the information of the profile<br />4. User selects the "done" option and is taken back to the previous screen | 
+| **Flow** | 1. User is on any screen where a username is displayed<br />2. User selects username<br />3. System retrieves user information from database<br />4. User is taken to user profile screen<br />5. User is able to view the information of the profile<br />6. User selects the "done" option and is taken back to the previous screen | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -169,7 +169,7 @@
 | **Trigger** | Select search option/bar | 
 | **PreCondition** | Have keywords to search for | 
 | **PostCondition** | The set of results is retrived | 
-| **Flow** | 1. User selects the search bar option<br />2. User enters a set of keywords into the search bar <br /> | 
+| **Flow** | 1. User is on Main/Home screen<br />2. User selects "search for a task" option<br />3. User is brought to List of Tasks page with search bar at top<br />4. User selects the search bar<br />5. User enters a set of keywords into the search bar <br />6. System retrieves tasks with keywords in title or description<br />7. Results displayed on List of Tasks page<br /> | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -187,7 +187,7 @@
 | **Trigger** | Search items returned | 
 | **PreCondition** | 04.01.01 acheived | 
 | **PostCondition** | Search results displayed to user | 
-| **Flow** | 1. User selects the "enter" option to process the query<br />2. User is returned the tasks with the proper information that match the query | 
+| **Flow** | 1. Same as use case 04.01.01 with specified detials displayed in results | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -205,7 +205,7 @@
 | **Trigger** | User selects "Make Bid" option in task description | 
 | **PreCondition** | Task is selected and has status: requested or bidded | 
 | **PostCondition** | Users bid is placed on task, task status set to bidded | 
-| **Flow** | 1. Task provider views list of tasks<br />2. Task details shown to provider<br />3. If status is requested or bidded, user selects "make bid" option<br />4. User prompted to enter monetary amount<br />5. Bid successfully placed on task | 
+| **Flow** | 1. Task provider is viewing List of Tasks screen<br />2. Task details shown to provider<br />3. If status is requested or bidded, user selects "make bid" option<br />4. User prompted to enter monetary amount<br />5. User confirms bid<br />6. System adds bid information to database | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -223,7 +223,7 @@
 | **Trigger** | User selects view my bids option | 
 | **PreCondition** | The user must have bid on the task | 
 | **PostCondition** | Display tasks the user has bid on | 
-| **Flow** | 1. User selects "view my bids" option<br />2. App displays list of tasks that user has bidded on with specified details | 
+| **Flow** | 1. User is on Main/Home screen<br />2. User selects "view my bids" option<br />3. System retrieves tasks that user has bids on from database<br />4. App displays list of tasks that user has bidded on with specified details | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -259,7 +259,7 @@
 | **Trigger** | User selects "Tasks bidded on" button | 
 | **PreCondition** | User has tasks that have been bidded on | 
 | **PostCondition** | User sees list of own tasks that have been bidded on | 
-| **Flow** | 1. User selects "tasks bidded on" option<br />2. User sees list of of own tasks with status: bidded | 
+| **Flow** | 1. User is on Main/Home screen<br />2. User selects "tasks bidded on" option<br />3. System retrieves users tasks with status: bidded from database<br />4. User sees list of of own tasks with status: bidded | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -277,7 +277,7 @@
 | **Trigger** | User selects task from list of tasks | 
 | **PreCondition** | List of tasks displayed | 
 | **PostCondition** | List of bids on selected task displayed | 
-| **Flow** | 1. User selects task with status: bidded<br />2. List of bids for task are shown | 
+| **Flow** | 1. All steps from use case 05.04.01<br />2. User selects task from list<br />3. User is brought to View Task screen and shown task details<br />4. User selects "view bids" option<br />5. System retrieves bids on task from database<br />6. List of bids for task are shown on Bids screen | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -295,7 +295,7 @@
 | **Trigger** | User selects 'accept bid' option | 
 | **PreCondition** | My task wityh a bid I want to accept | 
 | **PostCondition** | Bid accepted, winning bidder notified, all other bids cleared | 
-| **Flow** | 1. System supplies user with list of providers who have placed bids on a task<br />2. Requester selects one of the bids<br />3. System prompts to accept bid<br />4. User confirms<br />5. System changes task status changed to accepted<br />6. System clears all other bids<br />7. System notifies provider that their bid was accepted<br /> | 
+| **Flow** | 1. All steps from use case 05.05.01<br />2. System supplies user with list of providers who have placed bids on a task<br />3. Requester selects one of the bids<br />4. System prompts to accept bid<br />5. User confirms<br />6. System changes task status to assigned<br />7. System clears all other bids<br />8. System notifies provider that their bid was accepted<br /> | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -313,7 +313,7 @@
 | **Trigger** | User selects decline option | 
 | **PreCondition** | User has task with bid they want to decline | 
 | **PostCondition** | Bid is declined | 
-| **Flow** | 1. User selects task with status: bidded<br />2. List of bids for task are shown<br />3. User selects bid from list<br />4. User prompted to accept or decline bid<br />5. User selects decline<br />6. Bid removed from task | 
+| **Flow** | 1. All steps from use case 05.05.01<br />2. User selects bid from list<br />3. User prompted to accept or decline bid<br />4. User selects decline<br />5. System removes bid on task from database<br />6. Bid removed from task | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -331,7 +331,7 @@
 | **Trigger** | View list option | 
 | **PreCondition** | None | 
 | **PostCondition** | Lists tasks available to user | 
-| **Flow** | 1. User selects "view assigned tasks" option<br />2. User sees list of assigned tasks with specified details | 
+| **Flow** | 1. User is on Main/Home screen<br />2. User selects "view assigned tasks" option<br />3. System retrieves tasks that have status assigned and where user is provider<br />4. User sees list of assigned tasks with specified details | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -349,7 +349,7 @@
 | **Trigger** | User selects "view list" option | 
 | **PreCondition** | User has assigned tasks | 
 | **PostCondition** | List of assigned tasks displayed | 
-| **Flow** | 1. User selects option to view list of assigned tasks<br />2. System displays list of assigned tasks along with relevant information | 
+| **Flow** | 1. User is on Main/Home screen<br />2. User selects option to view list of assigned tasks<br />3. System retrieves users tasks with status assigned<br />4. System displays list of assigned tasks along with relevant information | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -367,7 +367,7 @@
 | **Trigger** | User selects option to set task to complete | 
 | **PreCondition** | User selects task they want to update | 
 | **PostCondition** | On success, task status is updated to 'done' | 
-| **Flow** | 1. User selects option to update status<br />2. System supplies list of valid status changes<br />3. User selects done option<br />4. System prompts for confirmation<br />5. User confirms<br />6. System updates status<br /> | 
+| **Flow** | 1. User is on View Task screen for task<br />2. User selects Edit Task option<br />3. User is brought to Modify Task screen<br />4. User selects option to update status<br />5. System supplies list of valid status changes<br />6. User selects done option<br />7. System prompts for confirmation<br />8. User confirms<br />9. System updates status in database<br /> | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -385,7 +385,7 @@
 | **Trigger** | User selects option to set task status | 
 | **PreCondition** | User selects task to update | 
 | **PostCondition** | Task status set to requested | 
-| **Flow** | 1. Provider does not complete task assigned to<br />2. Requester views task details<br />3. Requester selects "edit status"<br />4. Requester changes status from assigned to requested<br />5. Task status updated  | 
+| **Flow** | 1. same as steps 1-5 from use case 07.01.01<br />2. Requester changes status from assigned to requested<br />3. same as steps 7-9 from use case 07.01.01 | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -403,7 +403,7 @@
 | **Trigger** | Select add image option | 
 | **PreCondition** | Must be adding or editing a selected task. Image must be under 65536 bytes | 
 | **PostCondition** | Image succesfully added to task | 
-| **Flow** | 1. User adds new task or edits existing task<br />2. User selects add image option<br />3. User takes photo or browses photo gallery on device<br />4. User uploads chosen photo(s)<br />5. Photos appear in task details | 
+| **Flow** | 1. User is on Add/Edit Task Screen<br />2. User selects add image option<br />3. User takes photo or browses photo gallery on device<br />4. User uploads chosen photo(s)<br />5. System adds photos to task information in database<br />5. Photos appear in task details | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -421,7 +421,7 @@
 | **Trigger** | User selects "view images" option | 
 | **PreCondition** | User viewing a task | 
 | **PostCondition** | Task photos shown to user | 
-| **Flow** | 1. User views details for a task<br />2. If there are photos attached to a task, User selects one<br />3. Photo attached to to task is shown to user | 
+| **Flow** | 1. User is on View Task screen for a task<br />2. If there are photos attached to a task, User selects thumbnail<br />3. System shows enlarged version of photo attached to task to user | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -439,7 +439,7 @@
 | **Trigger** | User selects add location option | 
 | **PreCondition** | User has a task and a desired location | 
 | **PostCondition** | Location added to task | 
-| **Flow** | 1. User adds new task or edits existing task <br />2. User enters information into location field of task <br />3. Location information is added to task details | 
+| **Flow** | 1. User is on Add/Edit Task screen<br />2. User enters information into location field of task <br />3. System adds location information to task details in database<br />3. Location information is shown in task details | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -457,7 +457,7 @@
 | **Trigger** | User selects view map option | 
 | **PreCondition** | User viewing task with a location | 
 | **PostCondition** | User sees location on map | 
-| **Flow** | 1. User selects task from a list<br />2. User selects "view location" from task details<br />3. App shows geo location for task on a map | 
+| **Flow** | 1. User is on View Task screen for a task<br />2. User selects "view geo-location" option<br />3. System retrieves location information for task from database<br />4. System shows geo location for task on a map | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -475,7 +475,7 @@
 | **Trigger** | User selects "map of all tasks" option | 
 | **PreCondition** | Tasks within 5 km with status: requested/bidded exist | 
 | **PostCondition** | Map of all tasks displayed to user | 
-| **Flow** | 1. User selects "map of all tasks" option<br />2. App retrieves location of user<br />3. App searches for tasks within 5 km of location with status: requested/bidded<br />4. Map with tasks is shown to user | 
+| **Flow** | 1. User is on Main/Home screen<br />2. User selects "view map of all tasks" option<br />3. System retrieves location of user<br />4. System retrieves tasks within 5 km of location with status: requested/bidded from database<br />5. Map with tasks is shown to user on Maps screen | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -493,7 +493,7 @@
 | **Trigger** |  | 
 | **PreCondition** | User is viewing a user profile. | 
 | **PostCondition** | User sees a rating. | 
-| **Flow** | 1. User views profile of requestor or provider<br />2. Average rating of user shown in profile | 
+| **Flow** | 1. User is on screen with provider or requesters username displayed<br />2. User selects username<br />3. System retrieves user information from database<br />4. User views profile of requestor or provider<br />5. Average rating of user shown in profile | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -511,11 +511,10 @@
 | **Trigger** | User selects "give rating" option | 
 | **PreCondition** | User sets task status: done | 
 | **PostCondition** | Rating given to user | 
-| **Flow** | 1. Requester sets task status to done<br />2. Application prompts user to give rating out of 5<br />3. User sets rating for other user out of 5<br />4. Rating for task is saved and average rating is updated | 
+| **Flow** | 1. Requester sets task status to done on Modify Task screen<br />2. System prompts users (requester and provider) to give rating out of 5<br />3. User sets rating for other user out of 5<br />4. Rating for task is saved and average rating is updated in database by the system | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
 | **Related Artifacts** |  | 
 
-##### Test Cases 
- 
+##### Test Cases
