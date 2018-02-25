@@ -169,7 +169,7 @@
 | **Trigger** | Select search option/bar | 
 | **PreCondition** | Have keywords to search for | 
 | **PostCondition** | The set of results is retrived | 
-| **Flow** | 1. User is on Main/Home screen<br />2. User selects "search for a task" option<br />3. User is brought to List of Tasks page with search bar at top<br />4. User selects the search bar<br />5. User enters a set of keywords into the search bar <br />6. System retrieves tasks with keywords in title or description<br />7. Results displayed on List of Tasks page<br /> | 
+| **Flow** | 1. User is on Main/Home screen<br />2. User selects "search for a task" option<br />3. User is brought to List of Tasks page with search bar at top<br />4. User selects the search bar<br />5. User enters a set of keywords into the search bar <br />6. Database is searched for tasks that contain the entered keywords<br /> 7. System retrieves tasks with keywords in title or description<br />8. Results displayed on List of Tasks page<br /> | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
