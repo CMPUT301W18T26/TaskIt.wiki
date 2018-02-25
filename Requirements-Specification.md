@@ -25,7 +25,7 @@
 | **Trigger** | User chooses the add task option | 
 | **PreCondition** | User has tasks | 
 | **PostCondition** | User is able to view list of tasks and status | 
-| **Flow** | 1. User is on Main/Home screen<br />2. User chooses view my tasks option<br />3. System displays list of users tasks with titles and status on List of Tasks Screen<br /> | 
+| **Flow** | 1. User is on Main/Home screen<br />2. User chooses View All My Requested Tasks option<br />3. System displays list of users tasks with titles and status on My Requested Tasks page<br /> | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
