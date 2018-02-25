@@ -439,7 +439,7 @@
 | **Trigger** | User selects add location option | 
 | **PreCondition** | User has a task and a desired location | 
 | **PostCondition** | Location added to task | 
-| **Flow** | 1. User is on Add/Edit Task screen<br />2. User selects Add/Edit Location button.<br /> 3. Modify Location page is displayed <br /> 4. User selects location from a map<br /> 4. User presses the confirm button<br />5. System adds location information to task details in database<br />6. Location information is shown in task details | 
+| **Flow** | 1. User is on Add/Edit Task screen<br />2. User selects Add/Edit Location button.<br /> 3. Modify Location page is displayed <br /> 4. User selects location from a map<br /> 5. User presses the confirm button<br />6. System adds location information to task details in database<br />7. Location information is shown in task details | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
