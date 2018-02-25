@@ -186,8 +186,8 @@
 | **Goal** | User sees search results | 
 | **Trigger** | Search items returned | 
 | **PreCondition** | 04.01.01 acheived | 
-| **PostCondition** | Search results displayed to user | 
-| **Flow** | 1. Same as use case 04.01.01 with specified detials displayed in results | 
+| **PostCondition** | Search results displayed to user with each task's task requester username, title, status, and lowest bid so far (if any) | 
+| **Flow** | 1. Task provider is viewing Search Results screen <br />2. As 04.01.01 has been achieved, tasks from the search are displayed <br />3. For each search result, the task requester username, title, status and lowest bid so far are displayed | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
