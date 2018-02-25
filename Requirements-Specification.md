@@ -439,7 +439,7 @@
 | **Trigger** | User selects add location option | 
 | **PreCondition** | User has a task and a desired location | 
 | **PostCondition** | Location added to task | 
-| **Flow** | 1. User is on Add/Edit Task screen<br />2. User enters information into location field of task <br />3. System adds location information to task details in database<br />3. Location information is shown in task details | 
+| **Flow** | 1. User is on Add/Edit Task screen<br />2. User selects Add/Edit Location button.<br /> 3. Modify Location page is displayed <br /> 4. User selects location from a map<br /> 4. User presses the confirm button<br />5. System adds location information to task details in database<br />6. Location information is shown in task details | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -457,7 +457,7 @@
 | **Trigger** | User selects view map option | 
 | **PreCondition** | User viewing task with a location | 
 | **PostCondition** | User sees location on map | 
-| **Flow** | 1. User is on View Task screen for a task<br />2. User selects "view geo-location" option<br />3. System retrieves location information for task from database<br />4. System shows geo location for task on a map | 
+| **Flow** | 1. User is on View Task screen for a task<br />2. User selects "view geo-location" option<br />3. System retrieves location information for task from database<br />4. System shows geo-location for task on Map page | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
