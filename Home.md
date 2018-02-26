@@ -15,3 +15,5 @@ Haozheng Qin
 4. [Glossary and Information Sources](https://github.com/CMPUT301W18T26/TaskIt/wiki/Glossary-and-Information-Sources)
 5. [License](https://github.com/CMPUT301W18T26/TaskIt/wiki/License)
 
+## Project Part 3
+1. [Object-Oriented Analysis and Design] (https://github.com/CMPUT301W18T26/TaskIt/wiki/UML)
