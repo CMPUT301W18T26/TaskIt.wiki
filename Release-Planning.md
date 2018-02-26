@@ -41,8 +41,7 @@ Here is a docs version of the project specs: [Google Docs Milestones](https://dr
 | Reuse Statement                     |   |   |   |   |   |   |   |   | O |
 | Demo Presentation                   |   |   |   |   |   |   |   |   | O |
 | Promotional Video                   |   |   |   |   |   |   | O |   | O |
-|    smSpace     |    smSpace     |    smSpace     |    smSpace     |    smSpace     |    smSpace     |    smSpace     |    smSpace     |    smSpace     |    smSpace     |
-| Blank Row | | | | | | | | | | |
+
 
 ## Project Part 4 Release Plan
 |                          | Use Case |
