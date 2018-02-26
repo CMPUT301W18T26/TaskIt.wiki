@@ -25,6 +25,10 @@ Here is a docs version of the project specs: [Google Docs Milestones](https://dr
 | **Project Pt. 4**					  |   |   |   |   |   |   |   |   |   |
 | Addressing feedback 				  |   |   |   | All |   |   |   |   |   |
 | Code Base of Prototype              |   |   |   | Colin | Julian | All |   |   |   |
+| Task Basics & Details Code Prototype              |   |   |   | Sharon | Julian | All |   |   |   |
+| Searching & ElasticSearch Imple. Code Prototype              |   |   |   | Colin | Kevin | All |   |   |   |
+| User Profile & Task Completed Code Prototype              |   |   |   | Brady | Michael | All |   |   |   |
+| Task Assigned & Task Bidding Code Prototype              |   |   |   | Sharon | Colin | All |   |   |   |
 | Code Documentation                  |   |   |   |   | Sharon |   |   |   |   |
 | Test Cases                          |   |   |   | Sharon | Kevin | Brady |   |   |   |
 | Object-Oriented Design              |   |   |   |   | Michael |   |   |   |   |
