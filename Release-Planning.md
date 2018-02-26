@@ -24,7 +24,6 @@ Here is a docs version of the project specs: [Google Docs Milestones](https://dr
 | Unit Testing 						  |   |   | Kevin/Michael |   |   |   |   |   |   |
 | **Project Pt. 4**					  |   |   |   |   |   |   |   |   |   |
 | Addressing feedback 				  |   |   |   | All |   |   |   |   |   |
-| Code Base of Prototype              |   |   |   | Colin | Julian | All |   |   |   |
 | Task Basics & Details Code Prototype              |   |   |   | Sharon | Julian | All |   |   |   |
 | Searching & ElasticSearch Imple. Code Prototype              |   |   |   | Colin | Kevin | All |   |   |   |
 | User Profile & Task Completed Code Prototype              |   |   |   | Brady | Michael | All |   |   |   |
