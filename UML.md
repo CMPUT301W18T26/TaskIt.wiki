@@ -1,1 +1,1 @@
-![](https://imgur.com/hNDYTgQ)
+![TaskIt UML diagram](https://github.com/CMPUT301W18T26/TaskIt/blob/master/doc/TaskItUML.png?raw=true)
