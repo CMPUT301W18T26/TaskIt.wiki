@@ -16,4 +16,4 @@ Haozheng Qin
 5. [License](https://github.com/CMPUT301W18T26/TaskIt/wiki/License)
 
 ## Project Part 3
-1. [Object-Oriented Analysis and Design] (https://github.com/CMPUT301W18T26/TaskIt/wiki/UML)
+1. [Object-Oriented Analysis and Design](https://github.com/CMPUT301W18T26/TaskIt/wiki/UML)
