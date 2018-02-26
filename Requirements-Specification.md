@@ -169,7 +169,7 @@
 | **Trigger** | Select search option/bar | 
 | **PreCondition** | Have keywords to search for | 
 | **PostCondition** | The set of results is retrived | 
-| **Flow** | 1. User is on Main/Home screen<br />2. User selects "search for a task" option<br />3. User is brought to List of Tasks page with search bar at top<br />4. User selects the search bar<br />5. User enters a set of keywords into the search bar <br />6. Database is searched for tasks that contain the entered keywords<br /> 7. System retrieves tasks with keywords in title or description<br />8. Results displayed on List of Tasks page<br /> | 
+| **Flow** | 1. User is on Main/Home screen<br />2. User selects "search for a task" option<br />3. User is brought to List of Tasks page with search bar at top<br />4. User selects the search bar<br />5. User enters a set of keywords into the search bar <br />6. Database is searched for tasks that contain the entered keywords<br />7. System retrieves tasks with keywords in title or description<br />8. Results displayed on List of Tasks page | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -187,7 +187,7 @@
 | **Trigger** | Search items returned | 
 | **PreCondition** | 04.01.01 acheived | 
 | **PostCondition** | Search results displayed to user with each task's task requester username, title, status, and lowest bid so far (if any) | 
-| **Flow** | 1. Task provider is viewing Search Results screen <br />2. As 04.01.01 has been achieved, tasks from the search are displayed <br />3. For each search result, the task requester username, title, status and lowest bid so far are displayed | 
+| **Flow** | 1. Task provider is viewing Search Results screen<br />2. As 04.01.01 has been achieved, tasks from the search are displayed<br />3. For each search result, the task requester username, title, status and lowest bid so far are displayed | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -277,7 +277,7 @@
 | **Trigger** | User selects task from list of tasks | 
 | **PreCondition** | List of tasks displayed | 
 | **PostCondition** | List of bids on selected task displayed | 
-| **Flow** | 1. All steps from use case 05.04.01. User sees Your Requested Tasks with Bids page, shown with list of own tasks with status: bidded<br />2. User selects task from list<br />3. User is brought to View Task screen and shown task details<br />4. User selects "view bids" option<br />5. System retrieves bids on task from database<br />6. List of bids for task are shown on Bids screen | 
+| **Flow** | 1. All steps from use case 05.04.01. User sees Your Requested Tasks with Bids page, shown with list of own tasks with status: bidded<br />2. User selects task from list<br />3. User is brought to View Task screen and shown task details<br />4. User selects "view bids" option<br />5. System retrieves bids on task from database<br />6. List of bids for task are shown on Bids screen  | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -295,7 +295,7 @@
 | **Trigger** | User selects 'accept bid' option | 
 | **PreCondition** | My task with a bid I want to accept | 
 | **PostCondition** | Bid accepted, winning bidder notified, all other bids cleared | 
-| **Flow** | 1. All steps from use case 05.05.01. User sees Bids page, shown with list of bids for their selected task<br />2. System supplies user with list of providers who have placed bids on a task<br />3. Requester selects one of the bids<br />4. System prompts to accept bid<br />5. User confirms<br />6. System changes task status to assigned<br />7. System clears all other bids<br />8. System notifies provider that their bid was accepted<br /> | 
+| **Flow** | 1. All steps from use case 05.05.01. User sees Bids page, shown with list of bids for their selected task<br />2. System supplies user with list of providers who have placed bids on a task<br />3. Requester selects one of the bids<br />4. System prompts to accept bid<br />5. User confirms<br />6. System changes task status to assigned<br />7. System clears all other bids<br />8. System notifies provider that their bid was accepted | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -403,7 +403,7 @@
 | **Trigger** | Select add image option | 
 | **PreCondition** | Must be adding or editing a selected task. Image must be under 65536 bytes | 
 | **PostCondition** | Image succesfully added to task | 
-| **Flow** | 1. User is on Add/Edit Task Screen<br />2. User selects add image option<br />3. User takes photo or browses photo gallery on device<br />4. User uploads chosen photo(s)<br />5. System adds photos to task information in database<br />5. Photos appear when the user selects View Photos from the View Task page | 
+| **Flow** | 1. User is on Add/Edit Task Screen<br />2. User selects add image option<br />3. User takes photo or browses photo gallery on device<br />4. User uploads chosen photo(s)<br />5. System adds photos to task information in database<br />6. Photos appear when the user selects View Photos from the View Task page | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -439,7 +439,7 @@
 | **Trigger** | User selects add location option | 
 | **PreCondition** | User has a task and a desired location | 
 | **PostCondition** | Location added to task | 
-| **Flow** | 1. User is on Add/Edit Task screen<br />2. User selects Add/Edit Location button.<br /> 3. Modify Location page is displayed <br /> 4. User selects location from a map<br /> 5. User presses the confirm button<br />6. System adds location information to task details in database<br />7. Location information is shown in task details | 
+| **Flow** | 1. User is on Add/Edit Task screen<br />2. User selects Add/Edit Location button.<br />3. Modify Location page is displayed <br />4. User selects location from a map<br />5. User presses the confirm button<br />6. System adds location information to task details in database<br />7. Location information is shown in task details | 
 | **Exceptions** |  | 
 | **Includes** |  | 
 | **Extends** |  | 
@@ -517,4 +517,5 @@
 | **Extends** |  | 
 | **Related Artifacts** |  | 
 
-##### Test Cases
+##### Test Cases 
+ 
