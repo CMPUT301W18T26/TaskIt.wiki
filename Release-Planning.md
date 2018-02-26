@@ -20,27 +20,27 @@ Here is a docs version of the project specs: [Google Docs Milestones](https://dr
 | Glossary and Information Sources    | X |   |   |   |   |   |   |   |   |
 | **Project Pt. 3**                   |   |   |   |   |   |   |   |   |   |
 | Addressing Feedback                 |   | O |   |   |   |   |   |   |   |
-| Object-Oriented Analysis and Design |   | O | O |   |   |   |   |   |   |
-| Unit Testing 						  |   |   | O |   |   |   |   |   |   |
+| Object-Oriented Analysis and Design |   | O | Kevin/Brady/Colin/Sharon/Julian |   |   |   |   |   |   |
+| Unit Testing 						  |   |   | Kevin/Michael |   |   |   |   |   |   |
 | **Project Pt. 4**					  |   |   |   |   |   |   |   |   |   |
-| Addressing feedback 				  |   |   |   | O |   |   |   |   |   |
-| Code Base of Prototype              |   |   |   | O | O | O |   |   |   |
-| Code Documentation                  |   |   |   |   | O |   |   |   |   |
-| Test Cases                          |   |   |   | O | O | O |   |   |   |
-| Object-Oriented Design              |   |   |   |   | O |   |   |   |   |
-| Release Planning                    |   |   |   |   | O |   |   |   |   |
-| Reuse Statement                     |   |   |   |   | O |   |   |   |   |
+| Addressing feedback 				  |   |   |   | All |   |   |   |   |   |
+| Code Base of Prototype              |   |   |   | Colin | Julian | All |   |   |   |
+| Code Documentation                  |   |   |   |   | Sharon |   |   |   |   |
+| Test Cases                          |   |   |   | Sharon | Kevin | Brady |   |   |   |
+| Object-Oriented Design              |   |   |   |   | Michael |   |   |   |   |
+| Release Planning                    |   |   |   |   | Julian |   |   |   |   |
+| Reuse Statement                     |   |   |   |   | Colin |   |   |   |   |
 | **Project Pt. 5**                   |   |   |   |   |   |   |   |   |   |
-| Addressing feedback                 |   |   |   |   |   |   | O |   |   |
-| Code Base of Prototype              |   |   |   |   |   |   | O | O | O |
-| Code Documentation                  |   |   |   |   |   |   | O |   |   |
-| Test Cases                          |   |   |   |   |   |   | O | O |   |
-| Requirements Specification          |   |   |   |   |   |   |   | O |   |
-| Object-Oriented Design              |   |   |   |   |   |   | O | O |   |
-| Release Planning                    |   |   |   |   |   |   | O |   |   |
-| Reuse Statement                     |   |   |   |   |   |   |   |   | O |
-| Demo Presentation                   |   |   |   |   |   |   |   |   | O |
-| Promotional Video                   |   |   |   |   |   |   | O |   | O |
+| Addressing feedback                 |   |   |   |   |   |   | All |   |   |
+| Code Base of Prototype              |   |   |   |   |   |   | Michael | Sharon | All |
+| Code Documentation                  |   |   |   |   |   |   | Kevin |   |   |
+| Test Cases                          |   |   |   |   |   |   | Brady | Michael |   |
+| Requirements Specification          |   |   |   |   |   |   |   | Julian |   |
+| Object-Oriented Design              |   |   |   |   |   |   | Colin | Kevin |   |
+| Release Planning                    |   |   |   |   |   |   | Sharon |   |   |
+| Reuse Statement                     |   |   |   |   |   |   |   |   | Brady |
+| Demo Presentation                   |   |   |   |   |   |   |   |   |  |
+| Promotional Video                   |   |   |   |   |   |   | Sharon |   | Colin |
 
 
 ## Project Part 4 Release Plan
