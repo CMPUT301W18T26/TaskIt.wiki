@@ -36,7 +36,9 @@ Here is a docs version of the project specs: [Google Docs Milestones](https://dr
 | Reuse Statement                     |   |   |   |   | Colin |   |   |   |   |
 | **Project Pt. 5**                   |   |   |   |   |   |   |   |   |   |
 | Addressing feedback                 |   |   |   |   |   |   | All |   |   |
-| Code Base of Prototype              |   |   |   |   |   |   | Michael | Sharon | All |
+| Offline Behaviour Code Prototype              |   |   |   |   |   |   | Michael | Sharon | All |
+| Geolocation and Maps Code Prototype             |   |   |   |   |   |   | Colin | Brady | All |
+| "Wow" Factor - Rating Code Prototype              |   |   |   |   |   |   | Julian | Kevin | All |
 | Code Documentation                  |   |   |   |   |   |   | Kevin |   |   |
 | Test Cases                          |   |   |   |   |   |   | Brady | Michael |   |
 | Requirements Specification          |   |   |   |   |   |   |   | Julian |   |
