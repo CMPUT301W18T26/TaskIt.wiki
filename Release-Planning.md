@@ -50,7 +50,7 @@ Here is a docs version of the project specs: [Google Docs Milestones](https://dr
 
 
 A more [detailed and collaborative timetable](https://docs.google.com/spreadsheets/d/1KGJ6gGXO9DXzk8NuezQe-FYqkSNQw5CqNWXvQO5_Z_E/edit#gid=0) is under development:
-![ui_v1.0](https://github.com/CMPUT301W18T26/TaskIt/blob/master/doc/taskitui1.2.png)
+![ui_v1.0](https://github.com/CMPUT301W18T26/TaskIt/blob/master/doc/GoogleSheetTimetable.png?raw=true)
 
 
 ## Project Part 4 Release Plan
