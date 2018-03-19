@@ -67,7 +67,7 @@ A more [detailed and collaborative timetable](https://docs.google.com/spreadshee
 | **User Profile**         | 
 |                          | 03.01.01: Create Account
 |                          | 03.02.01: Edit Contact Information
-|                          | 03.03.01: Show User Name
+
 | **Task Bidding**         |
 |                          | 05.01.01: Make a Bid
 |                          | 05.02.01: View Task User Bidded On
@@ -85,6 +85,7 @@ A more [detailed and collaborative timetable](https://docs.google.com/spreadshee
 ## Project Part 5 Release Plan
 |                          | Use Case |
 | ------------------------ | -------- |
+|**User Profile**          | 03.03.01: Show User Name
 | **Task Notification**    | 05.03.01: Notify of bid
 | **Searching**            |
 |                          | 04.01.01: Search By Keyword 
