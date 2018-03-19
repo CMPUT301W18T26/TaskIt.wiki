@@ -67,7 +67,7 @@ A more [detailed and collaborative timetable](https://docs.google.com/spreadshee
 | **User Profile**         | 
 |                          | 03.01.01: Create Account
 |                          | 03.02.01: Edit Contact Information
-
+|                          |
 | **Task Bidding**         |
 |                          | 05.01.01: Make a Bid
 |                          | 05.02.01: View Task User Bidded On
