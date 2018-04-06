@@ -14,6 +14,10 @@ A quote offered by the task provider to complete the chosen task. The task reque
 The username, email, and phone number of the selected user.
 ### Task Status
 Part of a tasks details. Can be requested, bidded, assigned, or done. Changes based on certain user actions.
+### myRequests
+Tasks that were created by the current user of the app
+### myTasks
+Tasks that the current user of the app has bid on
 
 ## Informational References
 ### Similar Apps
