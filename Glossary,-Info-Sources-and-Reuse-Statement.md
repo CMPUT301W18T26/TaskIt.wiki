@@ -88,7 +88,26 @@ Title: How to create files hierarchy in Androids '/data/data/pkg/files' director
 https://stackoverflow.com/questions/1889188/how-to-create-files-hierarchy-in-androids-data-data-pkg-files-directory <br/>
 Author: Daniel Lew, this work is licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License, source has been modified.
 
+Title: How to create files hierarchy in Androids '/data/data/pkg/files' directory? <br/>
+https://stackoverflow.com/questions/1889188/how-to-create-files-hierarchy-in-androids-data-data-pkg-files-directory <br/>
 
+**homev2.xml**
+Icons Used for Home Page <br/>
+https://en.wikipedia.org/wiki/File:Search_Noun_project_15028.svg <br/>
+This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication. </br>
+https://commons.wikimedia.org/wiki/File:Map_pin_icon.svg </br>
+This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license. <br/>
+Author: Mono <br/>
+https://pixabay.com/en/plus-sign-icon-button-green-304947/ <br/>
+Author: Clker-Free-Vector-Images <br/>
+This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication. <br/>
+https://commons.wikimedia.org/wiki/File:Toicon-icon-stone-copy.svg <br/>
+Author: Shannon E Thomas/toicon.com, http://www.toicon.com/ <br/>
+This file is licensed under the Creative Commons Attribution 4.0 International license.	<br/>
+Attribution: Shannon E Thomas/toicon.com <br/>
+https://commons.wikimedia.org/wiki/File:User_font_awesome.svg <br/>
+This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license. <br/>
+Attribution: Font Awesome by Dave Gandy – http://fontawesome.io	<br/>
 
 
 
