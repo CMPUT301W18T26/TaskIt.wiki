@@ -40,3 +40,51 @@ distributed under the License is distributed on an "AS IS" BASIS,
 WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
+
+## Reuse Statement
+**List Activity**
+
+Used for setting up tabs </br>
+https://stackoverflow.com/questions/11622539/how-do-i-use-tabhost-for-android </br>
+Author jiw_cs, no license stated</br>
+
+http://www.viralandroid.com/2015/09/simple-android-tabhost-and-tabwidget-example.html </br>
+Author Pacific P. Regmi, no license stated
+
+**Photo.java** 
+
+Used for sending images to the server </br>
+https://stackoverflow.com/questions/41097432/send-jpg-images-to-server-json </br>
+Author Moeen Kashisaz, no license stated
+
+**TaskActivity.java**
+
+Used to access the camera and stored media </br>
+https://guides.codepath.com/android/Accessing-the-Camera-and-Stored-Media </br>
+Author: GitHub repository https://github.com/codepath/android_guides/wiki/Accessing-the-Camera-and-Stored-Media/_history?page=1 </br>
+
+Prompting user to access storage or camera </br>
+http://www.theappguruz.com/blog/android-take-photo-camera-gallery-code-sample </br>
+Author: Tejas Jasani, no license stated
+
+**TaskItData.java**
+
+Using a singleton </br>
+https://www.geeksforgeeks.org/singleton-class-java/ </br>
+Title: Singleton Class in Java</br>
+Author: GeeksForGeeks, This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License. </br>
+
+**TaskItFile.java**
+
+Using GSON </br>
+https://stackoverflow.com/questions/12384064/gson-convert-from-json-to-a-typed-arraylistt </br>
+Author: Alex, no license stated
+
+
+
+
+
+
+
+
+
