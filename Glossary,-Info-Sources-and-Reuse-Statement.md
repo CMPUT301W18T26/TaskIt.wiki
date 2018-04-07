@@ -45,17 +45,19 @@ limitations under the License.
 **List Activity**
 
 Used for setting up tabs <br/>
+Title: How do I use tabHost for Android <br/>
 https://stackoverflow.com/questions/11622539/how-do-i-use-tabhost-for-android <br/>
-Author jiw_cs, no license stated<br/>
+Author jiw_cs, this work is licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License, source has been modified.<br/>
 
 http://www.viralandroid.com/2015/09/simple-android-tabhost-and-tabwidget-example.html <br/>
-Author Pacific P. Regmi, no license stated
+Author Pacific P. Regmi, This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License.
 
 **Photo.java** 
 
 Used for sending images to the server <br/>
+Title: Send jpg images to server (json) <br/>
 https://stackoverflow.com/questions/41097432/send-jpg-images-to-server-json <br/>
-Author Moeen Kashisaz, no license stated
+Author Moeen Kashisaz, this work is licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License, source has been modified.
 
 **TaskActivity.java**
 
@@ -77,9 +79,14 @@ Author: GeeksForGeeks, This work is licensed under a Creative Commons Attributio
 **TaskItFile.java**
 
 Using GSON  <br/>
+Title: Gson - convert from Json to a typed ArrayList<T> <br/>
 https://stackoverflow.com/questions/12384064/gson-convert-from-json-to-a-typed-arraylistt  <br/>
-Author: Alex, no license stated  <br/>
+Author: Alex, this work is licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License, source has been modified.  <br/>
 
+Filing hierarchy <br/>
+Title: How to create files hierarchy in Androids '/data/data/pkg/files' directory? <br/>
+https://stackoverflow.com/questions/1889188/how-to-create-files-hierarchy-in-androids-data-data-pkg-files-directory <br/>
+Author: Daniel Lew, this work is licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License, source has been modified.
 
 
 
