@@ -95,6 +95,7 @@ https://stackoverflow.com/questions/1889188/how-to-create-files-hierarchy-in-and
 Icons Used for Home Page <br/>
 https://en.wikipedia.org/wiki/File:Search_Noun_project_15028.svg <br/>
 This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication. <br/>
+Author: Fission Strategy, https://thenounproject.com/fissionstrategy/
 https://commons.wikimedia.org/wiki/File:Map_pin_icon.svg <br/>
 This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license. <br/>
 Author: Mono <br/>
