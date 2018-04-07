@@ -60,25 +60,25 @@ Author Moeen Kashisaz, no license stated
 **TaskActivity.java**
 
 Used to access the camera and stored media </br>
-https://guides.codepath.com/android/Accessing-the-Camera-and-Stored-Media </br>
-Author: GitHub repository https://github.com/codepath/android_guides/wiki/Accessing-the-Camera-and-Stored-Media/_history?page=1 </br>
+https://guides.codepath.com/android/Accessing-the-Camera-and-Stored-Media  
+Author: GitHub repository https://github.com/codepath/android_guides/wiki/Accessing-the-Camera-and-Stored-Media/_history?page=1  
 
-Prompting user to access storage or camera </br>
-http://www.theappguruz.com/blog/android-take-photo-camera-gallery-code-sample </br>
-Author: Tejas Jasani, no license stated
+Prompting user to access storage or camera  
+http://www.theappguruz.com/blog/android-take-photo-camera-gallery-code-sample  
+Author: Tejas Jasani, no license stated  
 
 **TaskItData.java**
 
-Using a singleton </br>
-https://www.geeksforgeeks.org/singleton-class-java/ </br>
-Title: Singleton Class in Java</br>
-Author: GeeksForGeeks, This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License. </br>
+Using a singleton  
+https://www.geeksforgeeks.org/singleton-class-java/  
+Title: Singleton Class in Java  
+Author: GeeksForGeeks, This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License.  
 
 **TaskItFile.java**
 
-Using GSON </br>
-https://stackoverflow.com/questions/12384064/gson-convert-from-json-to-a-typed-arraylistt </br>
-Author: Alex, no license stated
+Using GSON  
+https://stackoverflow.com/questions/12384064/gson-convert-from-json-to-a-typed-arraylistt  
+Author: Alex, no license stated  
 
 
 
