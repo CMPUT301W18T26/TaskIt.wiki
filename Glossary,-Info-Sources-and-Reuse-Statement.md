@@ -111,7 +111,9 @@ This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unp
 Attribution: Font Awesome by Dave Gandy – http://fontawesome.io	<br/>
 
 
-
+Title: How to create files hierarchy in Androids '/data/data/pkg/files' directory? <br/>
+https://stackoverflow.com/questions/3850795/android-image-viewer-app <br/>
+Author: ben75, this work is licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License, source has been modified.
 
 
 
