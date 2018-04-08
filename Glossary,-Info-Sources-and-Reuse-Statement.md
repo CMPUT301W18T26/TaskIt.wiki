@@ -110,7 +110,7 @@ https://commons.wikimedia.org/wiki/File:User_font_awesome.svg <br/>
 This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license. <br/>
 Attribution: Font Awesome by Dave Gandy – http://fontawesome.io	<br/>
 
-
+**PhotoViewActivity.java** <br/>
 Title: Android : save a Bitmap to bmp file format <br/>
 https://stackoverflow.com/questions/3850795/android-image-viewer-app <br/>
 Author: ben75, this work is licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License, source has been modified.
