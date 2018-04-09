@@ -9,46 +9,6 @@ You must have some server connectivity working by project part 4.
 The project is split into 6 parts (0 through 5). 
 Here is a docs version of the project specs: [Google Docs Milestones](https://drive.google.com/open?id=1tkgzLPImNy8erC-_Hv62T9kR9g1WANRL).
 
-## Timetable
-|                |    Feb. 12     |     Feb. 19    |     Feb. 26    |      Mar. 5    |     Mar. 12    |      Mar. 19   |     Mar. 26    |      Apr. 2    |     Apr. 9     |
-| -------------- | -------------  | -------------  | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- |
-|   **Milestones**   | [Pt.2 Feb. 16](https://docs.google.com/document/d/1ZohKPeuXttiy5rMsMVWiX4aQy3ldk0BHOt4SWmqoOFk/edit?usp=sharing) | | [Pt.3 Feb. 26](https://docs.google.com/document/d/1jKcHuWA9c4idvz0kUKmCACMEDdvLkfJCGPc_SWYsvk8/edit?usp=sharing) | | | [Pt.4 Mar. 19 ](https://docs.google.com/document/d/1EE3DW04-iF1pVxHtddB0nsmFXHjmsIjxI6J1UrI4z48/edit?usp=sharing)  | | | [Pt.5 Apr. 9](https://docs.google.com/document/d/1QvfEenIxtVS3sdO_sKwUB9tuDL1Lini5WqaoeedmKXk/edit?usp=sharing) |
-| **Project Pt. 2**                   |   |   |   |   |   |   |   |   |   |
-| Requirements Specification          | X |   |   |   |   |   |   |   |   |
-| UI Mockup and Storyboard            | X |   |   |   |   |   |   |   |   |
-| Release Planning                    | X |   |   |   |   |   |   |   |   |
-| Glossary and Information Sources    | X |   |   |   |   |   |   |   |   |
-| **Project Pt. 3**                   |   |   |   |   |   |   |   |   |   |
-| Addressing Feedback                 |   | O |   |   |   |   |   |   |   |
-| Object-Oriented Analysis and Design |   | O | Kevin/Brady/Colin/Sharon/Julian |   |   |   |   |   |   |
-| Unit Testing 						  |   |   | Kevin/Michael |   |   |   |   |   |   |
-| **Project Pt. 4**					  |   |   |   |   |   |   |   |   |   |
-| Addressing feedback 				  |   |   |   | All |   |   |   |   |   |
-| Task Basics & Details Code Prototype              |   |   |   | Sharon | Julian | All |   |   |   |
-| Searching & ElasticSearch Imple. Code Prototype              |   |   |   | Colin | Kevin | All |   |   |   |
-| User Profile & Task Completed Code Prototype              |   |   |   | Brady | Michael | All |   |   |   |
-| Task Assigned & Task Bidding Code Prototype              |   |   |   | Sharon | Colin | All |   |   |   |
-| Code Documentation                  |   |   |   |   | Sharon |   |   |   |   |
-| Test Cases                          |   |   |   | Sharon | Kevin | Brady |   |   |   |
-| Object-Oriented Design              |   |   |   |   | Michael |   |   |   |   |
-| Release Planning                    |   |   |   |   | Julian |   |   |   |   |
-| Reuse Statement                     |   |   |   |   | Colin |   |   |   |   |
-| **Project Pt. 5**                   |   |   |   |   |   |   |   |   |   |
-| Addressing feedback                 |   |   |   |   |   |   | All |   |   |
-| Offline Behaviour Code Prototype              |   |   |   |   |   |   | Michael | Sharon | All |
-| Geolocation and Maps Code Prototype             |   |   |   |   |   |   | Colin | Brady | All |
-| "Wow" Factor - Rating Code Prototype              |   |   |   |   |   |   | Julian | Kevin | All |
-| Code Documentation                  |   |   |   |   |   |   | Kevin |   |   |
-| Test Cases                          |   |   |   |   |   |   | Brady | Michael |   |
-| Requirements Specification          |   |   |   |   |   |   |   | Julian |   |
-| Object-Oriented Design              |   |   |   |   |   |   | Colin | Kevin |   |
-| Release Planning                    |   |   |   |   |   |   | Sharon |   |   |
-| Reuse Statement                     |   |   |   |   |   |   |   |   | Brady |
-| Demo Presentation                   |   |   |   |   |   |   |   |   |  |
-| Promotional Video                   |   |   |   |   |   |   | Sharon |   | Colin |
-
-
-
 A more [detailed and collaborative timetable](https://docs.google.com/spreadsheets/d/1KGJ6gGXO9DXzk8NuezQe-FYqkSNQw5CqNWXvQO5_Z_E/edit#gid=0) is under development:
 ![ui_v1.0](https://github.com/CMPUT301W18T26/TaskIt/blob/master/doc/GoogleSheetTimetable.png?raw=true)
 
