@@ -1,5 +1,5 @@
 # Welcome to the TaskIt wiki!
-
+[TaskIt! Promo video](https://www.youtube.com/watch?v=0cfvsi6C0J8&feature=youtu.be)
 ## Team
 Colin D'Amore<br>
 Kevin Gordon<br>
