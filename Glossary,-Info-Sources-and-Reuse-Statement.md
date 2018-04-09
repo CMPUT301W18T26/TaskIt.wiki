@@ -63,7 +63,7 @@ Author Moeen Kashisaz, this work is licensed under a Creative Commons Attributio
 
 Used to access the camera and stored media <br/>
 https://guides.codepath.com/android/Accessing-the-Camera-and-Stored-Media <br/>  
-Author: GitHub repository https://github.com/codepath/android_guides/wiki/Accessing-the-Camera-and-Stored-Media/_history?page=1  
+Author: GitHub repository https://github.com/codepath/android_guides/wiki/Accessing-the-Camera-and-Stored-Media/_history?page=1, no license stated  
 
 Prompting user to access storage or camera  <br/>
 http://www.theappguruz.com/blog/android-take-photo-camera-gallery-code-sample <br/> 
