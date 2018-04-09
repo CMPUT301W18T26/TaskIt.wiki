@@ -115,5 +115,31 @@ Title: Android : save a Bitmap to bmp file format <br/>
 https://stackoverflow.com/questions/3850795/android-image-viewer-app <br/>
 Author: ben75, this work is licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License, source has been modified.
 
-
+**Video**
+https://www.pexels.com/photo/adult-brainstorming-business-career-440588/ <br/>
+This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication. <br/>
+https://www.pexels.com/photo/Thumbs_Up_Hand_Sign_Emoji_large.png <br/>
+This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication. <br/>
+https://www.pexels.com/photo/background-bills-cash-929277.jpg <br/>
+This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication. <br/>
+https://www.pexels.com/photo/chatting-cups-dog-745045.jpg <br/>
+This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication. <br/>
+https://www.pexels.com/photo/money-card-business-credit-card-50987.jpeg <br/>
+This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication. <br/>
+https://www.pexels.com/photo/mother-daughter-love-sunset-51953.jpeg <br/>
+This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication. <br/>
+https://www.pexels.com/photo/pexels-photo-225232.jpeg <br/>
+This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication. <br/>
+https://www.pexels.com/photo/pexels-photo-518244.jpeg <br/>
+This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication. <br/>
+https://www.pexels.com/photo/pexels-photo-796603.jpeg <br/>
+This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication. <br/>
+https://www.pexels.com/photo/pokemon-pokemon-go-mobile-trends-smartphone-163042.jpeg <br/>
+This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication. <br/>
+Title: Kids raking leaves <br/>
+https://youtu.be/Llfkd0hNRVc <br/>
+Author: Chris Nolan, this work is licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License, source has been modified. <br/>
+Title: Animal Care attendant - A day in the life <br/>
+https://youtu.be/Ws_xNrPOFys <br/>
+Author: careersnz, this work is licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License, source has been modified.
 
